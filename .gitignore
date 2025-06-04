@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 摄像头采集数据
+*.img
+stream_*.jpg
+frame_*.jpg
+target_binary.jpg
+target_result.jpg
+
+# 编辑器配置
+.vscode/
+
+# 敏感配置
+.env
+*.log
